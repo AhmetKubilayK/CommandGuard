@@ -1,0 +1,6 @@
+title: true
+sound: "ENTITY_VILLAGER_NO"
+message: "&cBu komutu kullanamazsın!"
+commands:
+  - "/gamemode"
+# Yenilemek için sunucuya reload atılması gerek o yüzden yapacaklarınızı baştan test edin!
